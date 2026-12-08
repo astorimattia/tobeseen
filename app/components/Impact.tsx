@@ -53,6 +53,12 @@ const featured = [
     className: "font-serif text-lg md:text-xl tracking-tight",
     logo: "/mnd-logo.webp",
   },
+  {
+    name: "Street Photography Magazine",
+    href: "https://streetphotographymagazine.com/article/si-san-juanito-permite/",
+    className: "font-sans font-light text-[0.7rem] md:text-xs tracking-[0.15em] md:tracking-[0.25em] uppercase",
+    logo: "/spm-logo.png",
+  },
 ];
 
 const BASE_VIEWS = 115000000;
