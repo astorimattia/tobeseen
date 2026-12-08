@@ -41,6 +41,18 @@ const featured = [
     className: "font-sans font-light text-[0.7rem] md:text-xs tracking-[0.15em] md:tracking-[0.25em] uppercase",
     logo: "/aap-logo.webp",
   },
+  {
+    name: "Netflix",
+    href: "https://www.netflix.com",
+    className: "font-sans font-semibold text-lg md:text-xl tracking-tight",
+    logo: "/netflix.svg",
+  },
+  {
+    name: "Mexico News Daily",
+    href: "https://mexiconewsdaily.com/culture/sledgehammer-ritual-san-juan-de-la-vega-guanajuato/",
+    className: "font-serif text-lg md:text-xl tracking-tight",
+    logo: "/mnd-logo.webp",
+  },
 ];
 
 const BASE_VIEWS = 115000000;
