@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useCallback } from "react";
+import React from "react";
 
 interface EventNavigationProps {
   currentIndex: number;
@@ -15,41 +15,9 @@ export default function EventNavigation({
   onPrevious, 
   onNext 
 }: EventNavigationProps) {
-  const [touchStart, setTouchStart] = useState<number | null>(null);
-  const [touchEnd, setTouchEnd] = useState<number | null>(null);
-
-  // Minimum distance for a swipe
-  const minSwipeDistance = 50;
-
-  const handleTouchStart = useCallback((e: React.TouchEvent) => {
-    setTouchEnd(null);
-    setTouchStart(e.targetTouches[0].clientX);
-  }, []);
-
-  const handleTouchMove = useCallback((e: React.TouchEvent) => {
-    setTouchEnd(e.targetTouches[0].clientX);
-  }, []);
-
-  const handleTouchEnd = useCallback(() => {
-    if (!touchStart || !touchEnd) return;
-    
-    const distance = touchStart - touchEnd;
-    const isLeftSwipe = distance > minSwipeDistance;
-    const isRightSwipe = distance < -minSwipeDistance;
-
-    if (isLeftSwipe) {
-      onNext();
-    } else if (isRightSwipe) {
-      onPrevious();
-    }
-  }, [touchStart, touchEnd, onNext, onPrevious]);
-
   return (
     <div 
       className="relative z-[60]"
-      onTouchStart={handleTouchStart}
-      onTouchMove={handleTouchMove}
-      onTouchEnd={handleTouchEnd}
     >
       {/* Navigation buttons */}
       <div className="flex items-center justify-between p-2 md:p-0">
