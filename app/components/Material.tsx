@@ -4,6 +4,13 @@ import Carousel, { GalleryItem } from "./Carousel";
 
 const GALLERY: GalleryItem[] = [
   {
+    id: "todossantos",
+    title: "Skach Koyl, Guatemala",
+    subtitle:
+      "A horse race from dawn to dusk, and no one wins.",
+    image: "/digital/todossantos.webp",
+  },
+  {
     id: "soccorso",
     title: "Festa del Soccorso, Italy",
     subtitle:
@@ -83,7 +90,7 @@ export default function Material() {
                 >
                   <span className="relative z-10">
                     <span className="sm:hidden">Browse all work</span>
-                    <span className="hidden sm:inline">Browse all work & stories</span>
+                    <span className="hidden sm:inline">Browse all work &amp; stories</span>
                   </span>
                   <svg
                     className="ml-3 w-5 h-5 transition-transform duration-300 group-hover:translate-x-1"
@@ -103,5 +110,4 @@ export default function Material() {
     </section>
   );
 }
-
 
