@@ -140,6 +140,24 @@ const EVENTS = [
         author: "Mattia Astori & Daniele Colucci",
         external: true,
       },
+      {
+        url: "https://mexiconewsdaily.com/culture/sledgehammer-ritual-san-juan-de-la-vega-guanajuato/",
+        title: "Mexico News Daily",
+        author: "September 12, 2026",
+        external: true,
+      },
+      {
+        url: "https://www.all-about-photo.com/photography-article/2236/si-san-juanito-permite-by-mattia-astori-and-daniele-colucci",
+        title: "All About Photo",
+        author: "October 31, 2026",
+        external: true,
+      },
+      {
+        url: "https://streetphotographymagazine.com/article/si-san-juanito-permite/",
+        title: "Street Photography Magazine",
+        author: "Issue 175, November 2026",
+        external: true,
+      },
     ],
   },
   {
