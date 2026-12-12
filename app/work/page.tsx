@@ -14,6 +14,13 @@ export default function WorkPage() {
 
   const EVENTS = [
     {
+      id: "todossantos",
+      title: "Skach Koyl, Guatemala",
+      year: "2026",
+      story: "On November 1 in Todos Santos Cuchumatán, a Mam Maya town high in the Cuchumatanes, men in red-striped traje ride a sand track back and forth from seven in the morning to five in the afternoon. There is no finish line and no winner: the vow is to ride four times in a lifetime. The next day, the same families are at the cemetery with their dead, including those of the civil war.",
+      images: ["/digital/todossantos.webp", "/digital/todossantos2.webp", "/digital/todossantos3.webp", "/digital/todossantos4.webp", "/digital/todossantos5.webp"],
+    },
+    {
       id: "soccorso",
       title: "Festa del Soccorso, Italy",
       year: "2026",
@@ -103,6 +110,7 @@ export default function WorkPage() {
 
   // Preload first few images from each event for faster loading
   const preloadImages = [
+    "/digital/todossantos.webp", "/digital/todossantos2.webp", "/digital/todossantos3.webp",
     "/digital/soccorso33.webp", "/digital/soccorso34.webp", "/digital/soccorso35.webp",
     "/digital/banni.webp", "/digital/banni2.webp", "/digital/banni3.webp",
     "/digital/mautkakuan.webp", "/digital/mautkakuan2.webp", "/digital/mautkakuan3.webp",
@@ -196,8 +204,6 @@ export default function WorkPage() {
                       </div>
                     )}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-
-
 
                     {/* Sensitive Content Label */}
                     {event.id === 'vegetarian' && (

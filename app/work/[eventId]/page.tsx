@@ -17,6 +17,13 @@ const EVENTS = [
     videoUrl: "https://vimeo.com/1214414319?share=copy&fl=sv&fe=ci",
   },
   {
+    id: "todossantos",
+    title: "Skach Koyl, Guatemala",
+    year: "2026",
+    story: "On November 1 in Todos Santos Cuchumatán, a Mam Maya town high in the Cuchumatanes, men in red-striped traje ride a sand track back and forth from seven in the morning to five in the afternoon. There is no finish line and no winner: the vow is to ride four times in a lifetime. The next day, the same families are at the cemetery with their dead, including those of the civil war.",
+    images: ["/digital/todossantos.webp", "/digital/todossantos2.webp", "/digital/todossantos3.webp", "/digital/todossantos4.webp", "/digital/todossantos5.webp"],
+  },
+  {
     id: "soccorso",
     title: "Festa del Soccorso, Italy",
     year: "2026",
@@ -138,6 +145,24 @@ const EVENTS = [
         url: "https://extremerituals.substack.com/p/si-san-juanito-permite",
         title: "Si San Juanito Permite",
         author: "Mattia Astori & Daniele Colucci",
+        external: true,
+      },
+      {
+        url: "https://mexiconewsdaily.com/culture/sledgehammer-ritual-san-juan-de-la-vega-guanajuato/",
+        title: "Mexico News Daily",
+        author: "September 12, 2026",
+        external: true,
+      },
+      {
+        url: "https://www.all-about-photo.com/photography-article/2236/si-san-juanito-permite-by-mattia-astori-and-daniele-colucci",
+        title: "All About Photo",
+        author: "October 31, 2026",
+        external: true,
+      },
+      {
+        url: "https://streetphotographymagazine.com/article/si-san-juanito-permite/",
+        title: "Street Photography Magazine",
+        author: "Issue 175, November 2026",
         external: true,
       },
     ],
