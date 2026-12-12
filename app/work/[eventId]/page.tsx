@@ -17,6 +17,13 @@ const EVENTS = [
     videoUrl: "https://vimeo.com/1214414319?share=copy&fl=sv&fe=ci",
   },
   {
+    id: "todossantos",
+    title: "Skach Koyl, Guatemala",
+    year: "2026",
+    story: "On November 1 in Todos Santos Cuchumatán, a Mam Maya town high in the Cuchumatanes, men in red-striped traje ride a sand track back and forth from seven in the morning to five in the afternoon. There is no finish line and no winner: the vow is to ride four times in a lifetime. The next day, the same families are at the cemetery with their dead, including those of the civil war.",
+    images: ["/digital/todossantos.webp", "/digital/todossantos2.webp", "/digital/todossantos3.webp", "/digital/todossantos4.webp", "/digital/todossantos5.webp", "/digital/todossantos6.webp", "/digital/todossantos7.webp", "/digital/todossantos8.webp", "/digital/todossantos9.webp", "/digital/todossantos10.webp", "/digital/todossantos11.webp", "/digital/todossantos12.webp"],
+  },
+  {
     id: "soccorso",
     title: "Festa del Soccorso, Italy",
     year: "2026",
