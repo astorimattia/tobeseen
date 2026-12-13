@@ -841,7 +841,7 @@ export default function AdminPage() {
                                                                                 {v.city && v.country ? ', ' : ''}
                                                                                 {v.country ? getCountryName(v.country) : ''}
                                                                                 {v.org && v.org !== 'unknown' && (
-                                                                                    <span className="text-gray-600 text-[10px] ml-2 truncate max-w-[120px]" title={v.org}>• {v.org}</span>
+                                                                                    <span className="text-gray-600 text-[10px] ml-2 truncate max-w-[120px]" title={v.org}>{v.org}</span>
                                                                                 )}
                                                                                 {v.referrer && v.referrer !== 'unknown' && (
                                                                                     <span className="text-gray-500"> via {v.referrer}</span>

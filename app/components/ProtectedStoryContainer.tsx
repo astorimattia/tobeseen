@@ -23,7 +23,6 @@ export default function ProtectedStoryContainer({ story }: ProtectedStoryContain
         )}
         <div className="flex items-center gap-4 text-sm text-zinc-500 uppercase tracking-wider">
           <span>{story.author}</span>
-          <span>•</span>
           <span>{story.publishDate}</span>
         </div>
       </header>
